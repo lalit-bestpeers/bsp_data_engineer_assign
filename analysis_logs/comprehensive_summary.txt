@@ -1,0 +1,14 @@
+VETERINARY CLINIC DATA ANALYSIS REPORT
+============================================================
+
+Generated on: 2026-06-25 18:31:09.540406
+
+KEY METRICS:
+- Total Revenue: $1,106,476.93
+- Total Appointments: 6743
+- Completion Rate: 70.46%
+- Unique Patients: 2000
+- Unique Providers: 34
+- Unique Clinics: 13
+
+Detailed tables are available in the 'analysis_logs/' directory.

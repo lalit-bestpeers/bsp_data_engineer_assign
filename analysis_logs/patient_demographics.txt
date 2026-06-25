@@ -1,0 +1,12 @@
+=== PATIENT DEMOGRAPHICS ===
+
+Age Statistics:
+count    2000.000000
+mean        6.479896
+std         2.925420
+min         1.492129
+25%         3.947981
+50%         6.521561
+75%         8.960986
+max        11.479808
+

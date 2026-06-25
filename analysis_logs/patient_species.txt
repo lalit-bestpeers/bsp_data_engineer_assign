@@ -1,0 +1,9 @@
+=== Patients by Species ===
+
+species  count
+    Dog   1004
+    Cat    587
+ Rabbit    163
+   Bird    154
+Hamster     92
+

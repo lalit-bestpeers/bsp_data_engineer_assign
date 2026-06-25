@@ -1,0 +1,43 @@
+=== Providers Information ===
+
+ provider_id first_name last_name             full_name credentials          specialty  clinic_id  hire_date termination_date  is_active updated_at
+        2001     Robert   Johnson    Dr. Robert Johnson         DVM   General Practice       1001 2020-12-16              NaT       True 2020-12-16
+        2002     Andrew      Hill       Dr. Andrew Hill  DVM, DACVS   General Practice       1001 2020-11-29              NaT       True 2020-11-29
+        2003     Amanda     Adams      Dr. Amanda Adams  DVM, DACVS Emergency Medicine       1001 2021-05-21              NaT       True 2021-05-21
+        2004     Donald    Nguyen     Dr. Donald Nguyen         DVM   General Practice       1002 2020-05-08              NaT       True 2020-05-08
+        2005     George   Ramirez    Dr. George Ramirez         DVM   General Practice       1002 2020-05-24              NaT       True 2020-05-24
+        2006       Lisa    Miller       Dr. Lisa Miller         VMD   General Practice       1003 2020-02-05              NaT       True 2020-02-05
+        2007    Matthew  Thompson  Dr. Matthew Thompson         DVM   General Practice       1003 2020-06-15              NaT       True 2020-06-15
+        2008     Sandra    Wright     Dr. Sandra Wright         VMD   General Practice       1004 2020-06-20              NaT       True 2020-06-20
+        2009   Kimberly   Jackson  Dr. Kimberly Jackson  DVM, DACVS          Dentistry       1004 2020-10-27              NaT       True 2020-10-27
+        2010     Joshua  Gonzalez   Dr. Joshua Gonzalez         DVM   General Practice       1004 2020-11-16              NaT       True 2020-11-16
+        2011      Brian  Anderson    Dr. Brian Anderson         DVM   General Practice       1004 2020-08-02              NaT       True 2020-08-02
+        2012    Anthony     Moore     Dr. Anthony Moore  DVM, DAVDC          Dentistry       1005 2020-08-29              NaT       True 2020-08-29
+        2013    William     White     Dr. William White         DVM            Surgery       1005 2020-08-03              NaT       True 2020-08-03
+        2014      Carol     Adams       Dr. Carol Adams  DVM, DACVS   General Practice       1006 2020-05-12              NaT       True 2020-05-12
+        2015       Paul  Campbell     Dr. Paul Campbell         DVM  Internal Medicine       1006 2020-06-25              NaT       True 2020-06-25
+        2016    Anthony     Moore     Dr. Anthony Moore  DVM, DAVDC        Dermatology       1006 2020-10-04              NaT       True 2020-10-04
+        2017     Joseph     Baker      Dr. Joseph Baker         DVM   General Practice       1006 2020-07-16              NaT       True 2020-07-16
+        2018     Daniel   Sanchez    Dr. Daniel Sanchez         DVM   General Practice       1007 2020-05-19              NaT       True 2020-05-19
+        2019     Joshua    Rivera     Dr. Joshua Rivera         DVM  Internal Medicine       1007 2020-05-31              NaT       True 2020-05-31
+        2020   Michelle  Robinson Dr. Michelle Robinson         DVM   General Practice       1008 2020-03-29              NaT       True 2020-03-29
+        2021    Jessica  Mitchell  Dr. Jessica Mitchell  DVM, DACVS            Surgery       1008 2020-07-14              NaT       True 2020-07-14
+        2022    Melissa    Nguyen    Dr. Melissa Nguyen  DVM, DACVS Emergency Medicine       1008 2020-06-10              NaT       True 2020-06-10
+        2023     Joseph Rodriguez  Dr. Joseph Rodriguez         VMD   General Practice       1009 2021-04-21              NaT       True 2021-04-21
+        2024   Patricia     Davis    Dr. Patricia Davis  DVM, DAVDC   General Practice       1009 2021-01-20              NaT       True 2021-01-20
+        2025      Carol   Ramirez     Dr. Carol Ramirez         DVM Emergency Medicine       1009 2021-05-13              NaT       True 2021-05-13
+        2026    Kenneth  Robinson  Dr. Kenneth Robinson         DVM        Dermatology       1010 2021-02-18              NaT       True 2021-02-18
+        2027      James     Baker       Dr. James Baker  DVM, DAVDC        Dermatology       1010 2020-11-04              NaT       True 2020-11-04
+        2028      Sarah     Adams       Dr. Sarah Adams         DVM            Surgery       1010 2021-01-01              NaT       True 2021-01-01
+        2029    William  Robinson  Dr. William Robinson  DVM, DAVDC            Surgery       1011 2020-02-14              NaT       True 2020-02-14
+        2030     Andrew     Lopez      Dr. Andrew Lopez         DVM            Surgery       1011 2020-06-22              NaT       True 2020-06-22
+        2031      Kevin     Allen       Dr. Kevin Allen         DVM   General Practice       1011 2020-07-18              NaT       True 2020-07-18
+        2032    William    Wright    Dr. William Wright         DVM           Oncology       1013 2021-03-13              NaT       True 2021-03-13
+        2033     Daniel     Young      Dr. Daniel Young         DVM          Dentistry       1013 2020-11-02              NaT       True 2020-11-02
+        2034      Karen    Thomas      Dr. Karen Thomas         DVM           Oncology       1013 2020-11-12              NaT       True 2020-11-12
+        2006       Lisa    Miller       Dr. Lisa Miller         VMD   General Practice       1010 2020-02-05              NaT       True 2020-02-05
+        2032    William    Wright    Dr. William Wright         DVM           Oncology       1003 2021-03-13              NaT       True 2021-03-13
+        2005     George   Ramirez    Dr. George Ramirez         DVM   General Practice       1006 2020-05-24              NaT       True 2020-05-24
+        2009   Kimberly   Jackson  Dr. Kimberly Jackson  DVM, DACVS          Dentistry       1010 2020-10-27              NaT       True 2020-10-27
+        2031      Kevin     Allen       Dr. Kevin Allen         DVM   General Practice       1010 2020-07-18              NaT       True 2020-07-18
+

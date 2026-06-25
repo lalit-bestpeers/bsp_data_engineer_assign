@@ -1,0 +1,12 @@
+=== Referral Sources ===
+
+             source  count
+       vet_referral    438
+      google_search    434
+            website    433
+       social_media    424
+    friend_referral    423
+    shelter_partner    408
+insurance_directory    391
+            walk_in    353
+

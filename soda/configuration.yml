@@ -1,0 +1,4 @@
+type: duckdb
+name: pawsfirst
+connection:
+  database: data/pawsfirst.duckdb

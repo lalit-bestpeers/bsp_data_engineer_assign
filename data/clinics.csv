@@ -1,0 +1,14 @@
+clinic_id,clinic_name,city,state,area,opened_date,closed_date,is_current,renamed_to,updated_at
+1001,PawsFirst Boston,Boston,MA,Northeast,2020-11-23,,True,,2020-11-23T00:00:00
+1002,PawsFirst Hartford,Hartford,CT,Northeast,2020-02-27,,True,,2020-02-27T00:00:00
+1003,PawsFirst Portland ME,Portland,ME,Northeast,2020-01-13,2025-03-01,True,,2020-01-13T00:00:00
+1004,PawsFirst Providence,Providence,RI,Northeast,2020-05-20,,True,,2020-05-20T00:00:00
+1005,PawsFirst Atlanta,Atlanta,GA,Southeast,2020-05-05,,True,,2020-05-05T00:00:00
+1006,PawsFirst Charlotte,Charlotte,NC,Southeast,2020-04-24,,True,,2020-04-24T00:00:00
+1007,PawsFirst Raleigh,Raleigh,NC,Southeast,2020-03-12,,True,,2020-03-12T00:00:00
+1008,PawsFirst Nashville,Nashville,TN,Southeast,2020-02-22,,True,,2020-02-22T00:00:00
+1009,PawsFirst Denver,Denver,CO,West,2020-12-12,,True,,2020-12-12T00:00:00
+1010,PawsFirst Phoenix,Phoenix,AZ,West,2020-10-06,,True,,2020-10-06T00:00:00
+1011,PawsFirst Salt Lake City,Salt Lake City,UT,West,2020-02-14,,True,,2020-02-14T00:00:00
+1012,Riverside,Riverside,CA,West,2020-10-29,,False,Riverside East,2024-06-15T00:00:00
+1013,Riverside East,Riverside,CA,West,2020-10-29,,True,,2024-06-15T00:00:00

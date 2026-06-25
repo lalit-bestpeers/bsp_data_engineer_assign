@@ -1,0 +1,17 @@
+=== Clinics Information ===
+
+ clinic_id              clinic_name           city state      area opened_date closed_date  is_current     renamed_to updated_at
+      1001         PawsFirst Boston         Boston    MA Northeast  2020-11-23         NaT        True            NaN 2020-11-23
+      1002       PawsFirst Hartford       Hartford    CT Northeast  2020-02-27         NaT        True            NaN 2020-02-27
+      1003    PawsFirst Portland ME       Portland    ME Northeast  2020-01-13  2025-03-01        True            NaN 2020-01-13
+      1004     PawsFirst Providence     Providence    RI Northeast  2020-05-20         NaT        True            NaN 2020-05-20
+      1005        PawsFirst Atlanta        Atlanta    GA Southeast  2020-05-05         NaT        True            NaN 2020-05-05
+      1006      PawsFirst Charlotte      Charlotte    NC Southeast  2020-04-24         NaT        True            NaN 2020-04-24
+      1007        PawsFirst Raleigh        Raleigh    NC Southeast  2020-03-12         NaT        True            NaN 2020-03-12
+      1008      PawsFirst Nashville      Nashville    TN Southeast  2020-02-22         NaT        True            NaN 2020-02-22
+      1009         PawsFirst Denver         Denver    CO      West  2020-12-12         NaT        True            NaN 2020-12-12
+      1010        PawsFirst Phoenix        Phoenix    AZ      West  2020-10-06         NaT        True            NaN 2020-10-06
+      1011 PawsFirst Salt Lake City Salt Lake City    UT      West  2020-02-14         NaT        True            NaN 2020-02-14
+      1012                Riverside      Riverside    CA      West  2020-10-29         NaT       False Riverside East 2024-06-15
+      1013           Riverside East      Riverside    CA      West  2020-10-29         NaT        True            NaN 2024-06-15
+

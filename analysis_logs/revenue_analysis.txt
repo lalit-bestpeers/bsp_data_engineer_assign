@@ -1,0 +1,6 @@
+=== REVENUE ANALYSIS ===
+
+Total Invoiced Amount: $1,106,476.93
+Total Paid Amount: $885,589.66
+Collection Rate: 80.04%
+

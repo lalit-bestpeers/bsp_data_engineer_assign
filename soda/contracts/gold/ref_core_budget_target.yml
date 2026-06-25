@@ -1,0 +1,24 @@
+dataset: pawsfirst/gold/ref_core_budget_target
+
+columns:
+  - name: clinic_id
+    data_type: integer
+    checks:
+      - missing:
+          name: clinic_id is always populated
+  - name: target_revenue
+    data_type: double
+    checks:
+      - missing:
+          name: target_revenue is always populated
+
+checks:
+  - schema:
+      name: Schema matches expected structure
+      allow_extra_columns: true
+      allow_other_column_order: true
+
+  - row_count:
+      name: Budget targets are populated
+      threshold:
+        must_be_greater_than: 100

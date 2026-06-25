@@ -1,0 +1,8 @@
+=== Appointment Status Distribution ===
+
+   status  count
+completed   4751
+cancelled    797
+scheduled    664
+  no_show    531
+

@@ -1,0 +1,6 @@
+=== APPOINTMENT ANALYSIS ===
+
+Total Appointments: 6743
+Completed: 4751 (70.46%)
+Cancelled: 797
+

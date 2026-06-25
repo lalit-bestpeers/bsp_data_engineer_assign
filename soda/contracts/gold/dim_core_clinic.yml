@@ -1,0 +1,30 @@
+dataset: pawsfirst/gold/dim_core_clinic
+
+columns:
+  - name: clinic_sk
+    data_type: uuid
+    checks:
+      - missing:
+          name: clinic_sk is always populated
+  - name: clinic_id
+    data_type: integer
+    checks:
+      - missing:
+          name: clinic_id is always populated
+  - name: is_current
+    data_type: boolean
+    checks:
+      - missing:
+          name: is_current is always populated
+
+checks:
+  - schema:
+      name: Schema matches expected structure
+      allow_extra_columns: true
+      allow_other_column_order: true
+
+  - duplicate:
+      name: clinic_sk is unique
+      columns:
+        - clinic_sk
+      must_be: 0

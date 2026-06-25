@@ -1,0 +1,26 @@
+=== DATA OVERVIEW ===
+
+Appointments: 6743 rows, 13 columns
+Columns: ['appointment_id', 'patient_id', 'provider_id', 'clinic_id', 'service_code', 'service_name', 'service_fee', 'appointment_date', 'scheduled_at', 'status', 'duration_minutes', 'created_at', 'updated_at']
+
+Budgets: 144 rows, 7 columns
+Columns: ['clinic_id', 'clinic_name', 'year', 'month', 'target_revenue', 'target_appointments', 'target_new_patients']
+
+Clinics: 13 rows, 10 columns
+Columns: ['clinic_id', 'clinic_name', 'city', 'state', 'area', 'opened_date', 'closed_date', 'is_current', 'renamed_to', 'updated_at']
+
+Invoices: 4751 rows, 14 columns
+Columns: ['invoice_id', 'appointment_id', 'patient_id', 'clinic_id', 'service_code', 'amount', 'payment_type', 'insurance_paid', 'patient_paid', 'invoice_date', 'paid_date', 'status', 'created_at', 'updated_at']
+
+Owners: 1600 rows, 9 columns
+Columns: ['owner_id', 'first_name', 'last_name', 'email', 'phone', 'city', 'state', 'created_at', 'updated_at']
+
+Patients: 2000 rows, 14 columns
+Columns: ['patient_id', 'owner_id', 'patient_name', 'species', 'breed', 'date_of_birth', 'sex', 'weight_lbs', 'clinic_id', 'insurance_provider', 'registration_date', 'is_active', 'created_at', 'updated_at']
+
+Providers: 39 rows, 11 columns
+Columns: ['provider_id', 'first_name', 'last_name', 'full_name', 'credentials', 'specialty', 'clinic_id', 'hire_date', 'termination_date', 'is_active', 'updated_at']
+
+Referrals: 3304 rows, 9 columns
+Columns: ['referral_id', 'patient_id', 'clinic_id', 'referral_source', 'stage', 'stage_entered_at', 'stage_exited_at', 'created_at', 'updated_at']
+

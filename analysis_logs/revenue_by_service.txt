@@ -1,0 +1,12 @@
+=== Revenue by Service ===
+
+           service_name    amount
+                Surgery 515794.61
+        Dental Cleaning 157807.68
+        Emergency Visit 118700.92
+Specialist Consultation 113591.72
+        X-Ray / Imaging  96141.02
+          Wellness Exam  47379.95
+        Follow-Up Visit  29808.31
+            Vaccination  27252.72
+

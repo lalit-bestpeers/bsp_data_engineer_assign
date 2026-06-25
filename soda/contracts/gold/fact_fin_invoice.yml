@@ -1,0 +1,30 @@
+dataset: pawsfirst/gold/fact_fin_invoice
+
+columns:
+  - name: invoice_id
+    data_type: integer
+    checks:
+      - missing:
+          name: invoice_id is always populated
+  - name: patient_sk
+    data_type: uuid
+    checks:
+      - missing:
+          name: patient_sk is linked
+  - name: clinic_sk
+    data_type: uuid
+    checks:
+      - missing:
+          name: clinic_sk is linked
+
+checks:
+  - schema:
+      name: Schema matches expected structure
+      allow_extra_columns: true
+      allow_other_column_order: true
+
+  - duplicate:
+      name: invoice_id is unique
+      columns:
+        - invoice_id
+      must_be: 0

@@ -1,0 +1,24 @@
+dataset: pawsfirst/silver/stg_vet_invoice
+
+columns:
+  - name: invoice_id
+    data_type: integer
+    checks:
+      - missing:
+          name: invoice_id is always populated
+  - name: clinic_id
+    data_type: integer
+    checks:
+      - missing:
+          name: clinic_id is always populated
+
+checks:
+  - schema:
+      name: Schema matches expected structure
+      allow_extra_columns: true
+      allow_other_column_order: true
+
+  - row_count:
+      name: Staged invoices is populated
+      threshold:
+        must_be_greater_than: 4000
